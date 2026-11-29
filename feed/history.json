@@ -684,6 +684,12 @@
       "generated": "2026-11-28T11:43:16.359Z",
       "advisory_count": 13,
       "digest": "7180527637bf4e454070c9ae62cf9010c99102114b30ff3d4ea0ad34b25832ff"
+    },
+    {
+      "cursor": "f300738e16707c2bb9ecf9ee3a920496911c10de046633b1ec347debccad772f",
+      "generated": "2026-11-29T11:54:54.301Z",
+      "advisory_count": 13,
+      "digest": "0049cfe57426e92b16407f4bd09914db50a8b902a7a09a4bfb5087779c6ad576"
     }
   ]
 }
