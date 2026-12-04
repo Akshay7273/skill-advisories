@@ -708,6 +708,12 @@
       "generated": "2026-12-03T02:13:36.966Z",
       "advisory_count": 13,
       "digest": "36fded1b133a4e04bf6176291e3c4309c0e3f0416054f5810935522a31bc6540"
+    },
+    {
+      "cursor": "dc3e18dd2a8ab60431981c25cdda71fd2810992a2b596ed621d50a0c3d36050c",
+      "generated": "2026-12-04T04:14:54.024Z",
+      "advisory_count": 13,
+      "digest": "2b81445133ec32d5a31146ad49b6db960d16ea0ba3738b0b5878e94e205c5db4"
     }
   ]
 }
