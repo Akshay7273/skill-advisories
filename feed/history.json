@@ -720,6 +720,12 @@
       "generated": "2026-12-05T11:55:50.156Z",
       "advisory_count": 13,
       "digest": "da8f1b58c28dfcf2e71aecd3374db721cda40a51f21b2a0f361aaae0d94fb0a8"
+    },
+    {
+      "cursor": "761542902adb713313d3b42d61a66cf6ca1d9c72935d6a514c2c567b361a689d",
+      "generated": "2026-12-06T11:52:18.643Z",
+      "advisory_count": 13,
+      "digest": "8b6235c1b1d265e20774059af477f038be6e55f207052bf065d063c2751580ba"
     }
   ]
 }
