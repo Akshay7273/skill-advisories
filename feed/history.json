@@ -738,6 +738,12 @@
       "generated": "2026-12-09T16:41:06.395Z",
       "advisory_count": 13,
       "digest": "bed7455a58b2b0047819be764f2ba438e733e28e9b89975c53d92a8c38070ca9"
+    },
+    {
+      "cursor": "2fb6d4b355840695464166b4aa36d7e760dd952b185153dcf747115862b1357e",
+      "generated": "2026-12-11T19:31:07.386Z",
+      "advisory_count": 13,
+      "digest": "37fa038696948c6845d204edf99b317ea7092812a8352d3345d803e05b1865a1"
     }
   ]
 }
