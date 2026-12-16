@@ -36,6 +36,24 @@
           "source": "https://api.securityscorecards.dev/projects/github.com/Akshay7273/skill-advisories"
         }
       }
+    },
+    {
+      "collected": "2026-12-04T06:43:02.914Z",
+      "source_commit": "895656f6a5e50ef1986cd96c26b5fad06e96498e",
+      "signals": {
+        "npm_downloads_last_month": {
+          "value": 204,
+          "source": "https://api.npmjs.org/downloads/point/last-month/@akshay7273/skill-advisories"
+        },
+        "github_stars": {
+          "value": 1,
+          "source": "https://api.github.com/repos/Akshay7273/skill-advisories"
+        },
+        "openssf_scorecard": {
+          "value": 7.2,
+          "source": "https://api.securityscorecards.dev/projects/github.com/Akshay7273/skill-advisories"
+        }
+      }
     }
   ]
 }
