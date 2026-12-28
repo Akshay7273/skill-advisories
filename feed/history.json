@@ -804,6 +804,12 @@
       "generated": "2026-12-27T10:15:15.581Z",
       "advisory_count": 13,
       "digest": "f80226f955d29c820e546e0ad513ac95a112f32ab3253b3189ce88ece08dad1d"
+    },
+    {
+      "cursor": "77ccc04378930f1b843baea5cbf2cc90825f295bb283e8f43231221d36951707",
+      "generated": "2026-12-28T11:27:56.627Z",
+      "advisory_count": 13,
+      "digest": "ab130992ab4dd818585bb060bb089b65713fcd15f3232a943d630b0aea056739"
     }
   ]
 }
