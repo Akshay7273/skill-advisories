@@ -822,6 +822,12 @@
       "generated": "2026-12-30T10:43:31.557Z",
       "advisory_count": 13,
       "digest": "ae5771b583855a87fc1c330850e711b4b939a93baa9e441cacfe8cdd59dfd137"
+    },
+    {
+      "cursor": "5f4188a68fecf7a9a65b4651e59e28d5c185f0567c4f1a31a8b83f602487917b",
+      "generated": "2027-01-01T11:02:19.987Z",
+      "advisory_count": 13,
+      "digest": "1ac142331087aae26f3ee1e791d4d7fcfa4e7fb88fdf68b36e4bb5bb4e5eee60"
     }
   ]
 }
