@@ -828,6 +828,12 @@
       "generated": "2027-01-01T11:02:19.987Z",
       "advisory_count": 13,
       "digest": "1ac142331087aae26f3ee1e791d4d7fcfa4e7fb88fdf68b36e4bb5bb4e5eee60"
+    },
+    {
+      "cursor": "4d17e8333606f237aa9f25bd694a7f48d8b988a65026af45d8df83e7a00f780b",
+      "generated": "2027-01-02T10:20:46.687Z",
+      "advisory_count": 13,
+      "digest": "6dc505238a62b65cd12c79b519641371471ba6597579d71fdda448bc67e482d2"
     }
   ]
 }
